@@ -1,0 +1,121 @@
+<!doctype html><html lang=de><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>33Z · Didos Brief</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f2e9;color:#203638;font:16px/1.55 system-ui}header{background:#123d40;color:#fffaf0;border-bottom:5px solid #d59963}main,header section{max-width:1080px;margin:auto;padding:28px 4%}small,.num{font:bold 12px system-ui;letter-spacing:1.6px;text-transform:uppercase;color:#995034}header small{color:#ffd69e}h1,h2,h3{font:normal 30px Georgia;margin:10px 0}h1{font-size:clamp(34px,5vw,56px)}h1 span{display:block;font:italic .58em Georgia;color:#ffdbad}header p{max-width:730px;margin-bottom:0}svg{float:right;width:17%;margin:12px 0 10px 15px}main{display:grid;grid-template-columns:2.2fr 1fr;gap:22px}article,aside section,dialog{background:#fffef9;border:1px solid #ddd6c9;border-radius:15px;padding:22px}aside section{margin-bottom:16px}button,summary{cursor:pointer;font:600 15px system-ui;color:#155355}button{padding:10px 13px;border:1px solid #b2c8c3;background:white;border-radius:9px;margin:3px 0}button:hover,button:not(.word)[aria-pressed=true],.primary{background:#19585a;color:white}.primary:hover{background:#103638}article p{margin:5px 0 15px}details{margin:12px 0}summary{padding:6px 0}.row{display:flex;gap:13px;border-top:1px solid #ebe4d9;padding:12px 0;font:22px/1.85 Georgia}.num{padding-top:13px;letter-spacing:0}.word{font:inherit;line-height:1.35;color:inherit;padding:0;border:none;background:none;border-radius:4px;margin:0}.word:hover{background:#dcece8;color:#123d40}.seen,.seen:hover,mark{background:#ffe27b;color:#362a0c}.group{white-space:nowrap}dialog{width:min(440px,94%);box-shadow:0 12px 80px #0003}dialog::backdrop{background:#102d32aa}input,textarea{width:100%;padding:10px;font:inherit;border:1px solid #9bb9b4;border-radius:7px;background:#fff}textarea{resize:vertical}#list div{padding:10px 0;border-top:1px solid #ddd;overflow-wrap:anywhere}#list button{padding:5px}#msg{color:#8f4227}aside{font-size:15px}aside h2{font-size:25px}footer{font-size:13px;color:#516566;margin-top:18px}button:focus-visible,summary:focus-visible{outline:3px solid #c76831} @media(max-width:780px){main{display:block}article{margin-bottom:16px;padding:15px}.row{font-size:20px;gap:8px}svg{width:21%}}@media print{main{display:block}dialog,article>button,aside button,svg{display:none}header,header small,h1 span{background:white;color:black}.row{break-inside:avoid}.seen{print-color-adjust:exact}}
+
+@media screen{
+*{touch-action:auto}
+button,summary{touch-action:manipulation;min-height:48px;line-height:1.3}
+summary{padding:13px 0}
+details{margin:0;border-bottom:1px solid #e8e4da;padding-bottom:4px}
+button:active,.word:active{background:#145659;color:white;transform:translateY(1px)}
+main{grid-template-columns:minmax(0,2.2fr) minmax(0,1fr)}
+article,aside,.row>div{min-width:0}
+article{align-self:start}
+.tools{position:sticky;top:0;top:env(safe-area-inset-top,0px);z-index:2;background:#fffef9;padding:7px 0;border-bottom:1px solid #d5ded8}
+.bar,.actions{display:flex;gap:8px;flex-wrap:wrap}
+.bar button,.actions button{flex:1 1 auto;margin:0;padding:9px}
+.bar #size{flex:0 0 48px;font: bold 19px Georgia}
+#msg:not(:empty){padding:6px 2px 0;font-size:15px}
+.row{scroll-margin-top:135px;padding:14px 0}
+.row>div{display:flex;flex-wrap:wrap;gap:6px 5px}
+.group{display:inline-flex}
+.word{min-height:48px;min-width:46px;padding:6px 7px;background:#f3f5ef;border-radius:8px;box-shadow:inset 0 -1px #dce3db}
+.word.seen{background:#ffe27b}
+.word[aria-pressed=true]{outline:2px solid #147260;outline-offset:-2px}
+.large .row{font-size:26px}
+#list button{padding:10px 12px}
+#notes{scroll-margin-top:12px}
+html:has(dialog[open]){overflow:hidden}
+dialog{max-height:92vh;max-height:92dvh;overscroll-behavior:contain;overflow-y:auto;overflow-wrap:anywhere}
+.actions{position:sticky;bottom:-1px;background:#fffef9;padding:8px 0}
+@media (hover:none){
+button:hover,.word:hover{color:inherit;background:#f3f5ef}
+button:not(.word)[aria-pressed=true]:hover,.primary:hover{color:white;background:#19585a}
+.word.seen:hover{background:#ffe27b;color:#362a0c}
+.word:active{background:#145659!important;color:white!important}
+}
+@media (max-width:950px){main{display:block}article{margin-bottom:18px}}
+@media (max-width:600px){
+main{padding:12px 8px}header section{padding:22px 16px}
+article{padding:14px 10px}.row{display:block;padding:10px 0}.num{display:block;padding:0 0 7px 3px}
+.bar button{font-size:14px;padding:7px 4px}.bar{gap:5px}
+.bar #mode{flex:1.3}.bar #jump{flex:1}.bar #size{flex-basis:46px}
+dialog{width:100%;max-width:100%;margin:auto auto 0;border-radius:22px 22px 0 0;padding:18px 18px max(12px,env(safe-area-inset-bottom))}
+dialog h2{font-size:26px}.actions button{flex:1 1 40%}
+}
+@media(max-height:490px){.tools,.actions{position:static}dialog{padding:12px 16px}dialog p{margin:8px 0}}
+@media(hover:hover){.word:hover{background:#dcece8;color:#123d40}}
+}
+@media print{.tools,.return{display:none}}
+</style>
+<header><section><svg viewBox="0 0 160 160" fill="none" stroke="#ffd49d" stroke-width="2" aria-hidden="true"><circle cx="80" cy="80" r="75"/><circle cx="80" cy="80" r="69" stroke-dasharray="2 5"/><path d="M29 96Q80 108 131 88L112 110H50Z" fill="#ca784f"/><path d="M79 100V26L119 38L79 41M36 52Q57 69 40 86L117 80Q129 59 111 47Z" fill="#ffdfae"/><path d="M79 46V91M38 118q10-6 20 0t20 0t20 0t20 0M56 126q10-6 20 0t20 0"/></svg>
+<small>Prima.nova &nbsp; / &nbsp; 33Z &nbsp; · &nbsp; Steigerungen</small><h1>„Pius Aeneas“ <span>– eine andere Sichtweise</span></h1>
+<p>Dido, die Königin von Karthago, nahm Äneas und die Trojaner nach einem Sturm bei sich auf. Sie verliebte sich in ihn. Doch die Götter erinnerten Äneas an seinen Auftrag, nach Italien zu segeln. Er fuhr fort.</p>
+<p>Stell dir vor, Dido könnte Krëusa schreiben, der ersten Frau des Äneas. Krëusa war bei der Flucht aus Troja verschwunden. Was verbindet die beiden Frauen in Didos Augen?</p></section></header>
+<main><article><small>Von Dido an Krëusa</small><h2>Der Brief</h2><p>Übersetze Satz für Satz. Mit <b>Aa</b> vergrößerst du den Text. Tippe auf ein Wort, wenn du feststeckst. Ein Hinweis kommt zuerst. Aufgedeckte Wörter bleiben <mark>gelb</mark>.</p>
+<div class=tools><div class=bar><button id=mode aria-pressed=false>Steigerungen suchen</button> <button id=jump>Merkliste (0)</button><button id=size aria-label="Größere Schrift im Brief" aria-pressed=false>Aa</button></div><div id=msg role=status></div></div>
+<p id=task hidden>Tippe auf alle Komparative und Superlative. Tippe noch einmal, um eine Markierung zu entfernen. Zum Nachschlagen beende die Suche.</p><div id=letter lang=la></div>
+<details><summary>Meine Übersetzung</summary><textarea id=draft rows=8 placeholder="Schreibe hier deinen Entwurf …" aria-label="Meine Übersetzung"></textarea></details>
+<footer>Wortschatz nach Prima.nova, Lektionen 1–33. Namen und die Wörter ¹ und ² sind ergänzt.</footer></article>
+<aside><section><small>Werkzeugkasten</small><h2>Wie steigert Dido?</h2>
+<details><summary>Komparativ erkennen</summary>Suche <b>-ior</b> oder im Neutrum <b>-ius</b>. Beispiel: altus → altior / altius (höher). Nach dem Stamm auf -ior- können weitere Endungen folgen.</details>
+<details><summary>Womit wird verglichen?</summary>Steht <b>quam</b> beim Komparativ? Dann folgt der Vergleich im gleichen Kasus. Fehlt quam, suche einen Ablativ. Beide Male passt im Deutschen oft „als“.</details>
+<details><summary>Superlativ übersetzen</summary>Achte auf <b>-issim-</b> und bei Adjektiven auf -er auf <b>-errim-</b>. Suche das Bezugswort. Nennt ein Genitiv die Gruppe? Dann passt oft „der …ste von allen“. Ohne Vergleichsgruppe kann „sehr …“ passen.</details>
+<details><summary>Den langen Satz knacken</summary>In Satz 04 gehören die beiden <i>et</i> zusammen. Stelle <i>te</i> und <i>me</i> einander gegenüber. In Satz 05 suche bei <i>dicunt</i> einen AcI. Ergänze im letzten Teil das ausgelassene <i>est</i>.</details></section>
+<section id=notes tabindex=-1><small>Zum Wiederholen</small><h2>Meine Merkliste</h2><button class=return id=ret>↑ Zurück zum Brief</button><div id=list></div><p>Übertrage die Wörter ins Heft. Hake sie danach ab.</p><button id=save>Notizen herunterladen</button><p id=storage></p><button id=reset>Neu beginnen</button></section>
+<section><small>Zum Schluss</small><h2>Wie klingt Dido?</h2>Lies die letzten beiden Ausrufe laut. Ist das Lob oder Spott? Begründe deine Lesart mit zwei Steigerungen aus dem Brief.</section></aside></main>
+<dialog id=pop aria-labelledby=title><small id=tag></small><h2 id=title></h2><div id=body></div><div class=actions><button id=back>Zurück</button> <button class=primary id=yes></button></div></dialog>
+<script>
+const vocab={"dido": ["Dido", "Dido, Königin von Karthago", "Name", ""], "creusae": ["Creusa", "Krëusa (hier im Dativ)", "Name", ""], "salutem": ["salūtem dīcere m. Dat.", "jdn. grüßen", "Lektion 24", "salūs (L 8), dīcere (L 14)"], "dicit": ["salūtem dīcere m. Dat.", "jdn. grüßen", "Lektion 24", "salūs (L 8), dīcere (L 14)"], "omnes": ["omnis", "ganz, jeder; Pl. alle", "Lektion 21", ""], "aeneam": ["Aeneas", "Äneas", "Name", ""], "pium": ["pius", "fromm, gerecht, pflichtbewusst", "Lektion 22", ""], "appellant": ["appellāre", "anrufen, nennen, bezeichnen (als)", "Lektion 15", ""], "sed": ["sed", "aber (1), sondern (2)", "Lektion 2", ""], "nemo": ["nēmō", "niemand", "Lektion 18", ""], "improbior": ["improbus", "schlecht, unanständig", "Lektion 18", "probus (L 21)"], "est": ["esse", "sein", "Lektion 1", ""], "illo": ["ille", "jener, jene, jenes", "Lektion 26", ""], "pio": ["pius", "fromm, gerecht, pflichtbewusst", "Lektion 22", ""], "aenea": ["Aeneas", "Äneas", "Name", ""], "superbior": ["superbus", "stolz, überheblich", "Lektion 13", "superbia (L 23)"], "crudelior": ["crūdēlis", "grausam", "Lektion 22", ""], "quam": ["quam", "1. als, wie\n2. mit Superlativ: möglichst", "Lektion 33", ""], "dux": ["dux", "Anführer", "Lektion 26", "dūcere (L 26)"], "troianorum": ["Troiani", "Trojaner", "Name", ""], "nam": ["nam", "denn, nämlich", "Lektion 1", ""], "reliquit": ["relinquere", "unbeachtet lassen, verlassen, zurücklassen", "Lektion 33", ""], "et": ["et", "und", "Lektion 1", ""], "te": ["tē Akk.", "dich", "Lektion 4", "tū (betont) (L 6)"], "honestissimam": ["honestus", "angesehen, ehrenhaft", "Lektion 31", "honor / honōs (L 31)"], "omnium": ["omnis", "ganz, jeder; Pl. alle", "Lektion 21", ""], "uxorum": ["uxor", "Ehefrau", "Lektion 4", ""], "me": ["mē (Akk.)", "mich", "Lektion 14", "egō (betont) (L 11)"], "potentissimam": ["potēns", "mächtig, stark", "Lektion 17", "potentia (L 17)"], "reginarum": ["rēgīna", "Königin", "Ergänzung 1", "rēx (L 13), rēgnum (L 17), rēgius (L 26)"], "quod": ["quod", "dass, weil", "Lektion 5", ""], "imperio": ["imperium", "Befehl, Befehlsgewalt, Herrschaft, Herrschaftsgebiet", "Lektion 17", "imperāre (L 16), imperātor (L 10)"], "deorum": ["deus m", "Gott, Gottheit", "Lektion 5", ""], "parere": ["pārēre", "gehorchen, sich richten nach", "Lektion 9", ""], "debuit": ["dēbēre", "müssen, sollen; schulden", "Lektion 25", ""], "ut": ["ut", "wie", "Lektion 10", ""], "ipse": ["ipse", "(er, sie, es) selbst", "Lektion 28", ""], "contendit": ["contendere", "eilen; sich anstrengen, behaupten", "Lektion 19", ""], "homines": ["homō", "Mensch", "Lektion 10", ""], "fatum": ["fātum", "Schicksal, Götterspruch", "Lektion 22", ""], "officium": ["officium", "Dienst, Pflicht(gefühl)", "Lektion 25", ""], "gravius": ["gravis", "schwer", "Lektion 22", ""], "esse": ["esse", "sein", "Lektion 1", ""], "amore": ["amor", "Liebe", "Lektion 25", "amāre (L 4)"], "dicunt": ["dīcere", "sagen, sprechen", "Lektion 14", ""], "quamquam": ["quamquam", "obwohl", "Lektion 17", ""], "nihil": ["nihil / nīl", "nichts", "Lektion 27", ""], "tristius": ["trīstis", "traurig, unfreundlich", "Lektion 22", ""], "officio": ["officium", "Dienst, Pflicht(gefühl)", "Lektion 25", ""], "dulcius": ["dulcis", "angenehm, süß", "Lektion 33", ""], "ille": ["ille", "jener, jene, jenes", "Lektion 26", ""], "fortis": ["fortis", "tapfer, kräftig", "Lektion 21", ""], "qui": ["quī, quae, quod", "welcher, welche, welches; der, die, das", "Lektion 15", ""], "amorem": ["amor", "Liebe", "Lektion 25", "amāre (L 4)"], "praeponere": ["praepōnere", "etwas (Akk.) einer Sache (Dat.) vorziehen", "Ergänzung 2", "pōnere (L 25)"], "non": ["nōn", "nicht", "Lektion 3", ""], "audet": ["audēre", "wagen", "Lektion 31", "audācia (L 28)"], "miserrimum": ["miser", "arm, erbärmlich, unglücklich", "Lektion 13", "miseria (L 26)"], "se": ["sē praebēre m. Akk.", "sich zeigen (als), sich erweisen (als)", "Lektion 33", "praebēre (L 9)"], "praebuit": ["sē praebēre m. Akk.", "sich zeigen (als), sich erweisen (als)", "Lektion 33", "praebēre (L 9)"], "talis": ["tālis", "derartig, ein solcher, so (beschaffen)", "Lektion 24", ""], "virtus": ["virtūs", "Tapferkeit, Tüchtigkeit, Vortrefflichkeit, Leistung; Pl. gute Eigenschaften, Verdienste", "Lektion 15", "vir (L 11)"], "virorum": ["vir", "Mann", "Lektion 11", "virtūs (L 15)"], "animus": ["animus", "Geist, Mut, Gesinnung, Herz", "Lektion 19", ""], "viri": ["vir", "Mann", "Lektion 11", "virtūs (L 15)"], "urbem": ["urbs", "Stadt, Hauptstadt", "Lektion 10", ""], "condet": ["condere", "verwahren, verbergen, bestatten; erbauen, gründen", "Lektion 33", ""]},lines=["Dido Creusae salutem dicit.", "Omnes Aeneam pium appellant, sed nemo improbior est illo pio Aenea.", "Nemo superbior, nemo crudelior est quam dux Troianorum.", "Nam reliquit et te, honestissimam omnium uxorum, et me, potentissimam omnium reginarum¹, quod imperio deorum parere debuit, ut ipse contendit.", "Homines fatum et officium gravius esse amore dicunt, quamquam nihil tristius est officio, nihil dulcius amore.", "Ille dux fortis, qui amorem officio praeponere² non audet, miserrimum omnium se praebuit.", "Talis est virtus virorum!", "Talis est animus viri, qui urbem potentissimam condet!"],$=id=>document.getElementById(id),key='prima33Z_v1',pop=$('pop'),draft=$('draft')
+let notes={},found=[],search=false,words=[],targets=[]
+try{let state=JSON.parse(localStorage.getItem(key));if(state){notes=state.notes;found=state.found;draft.value=state.draft}}catch{}
+function persist(){try{localStorage.setItem(key,JSON.stringify({notes,found,draft:draft.value}));$('storage').textContent='Auf diesem Gerät im Browser gespeichert. Sichere deine Arbeit vor dem Schließen als Textdatei.'}catch{$('storage').textContent='Lade deine Notizen vor dem Schließen herunter.'}}
+draft.oninput=persist
+lines.forEach((s,i)=>{
+let row=document.createElement('div');row.className='row';row.innerHTML='<span class=num>0'+(i+1)+'</span><div></div>'
+for(let token of s.split(' ')){
+let [,w,end]=token.match(/^([a-z]+)(.*)$/i),k=w.toLowerCase(),b=document.createElement('button'),g=document.createElement('span'),n=words.length
+g.className='group';b.className='word';b.textContent=w+end;b.dataset.k=k;words.push(b)
+let deg=/ior$|ius$/.test(k)?'Komparativ':/issimam$|errimum$/.test(k)?'Superlativ':''
+if(deg)targets.push(n)
+b.onclick=()=>{if(!search)return help(k,w,i)
+if(!deg){$('msg').textContent=w+' – prüfe den Wortstamm. Hier liegt keine Steigerung vor.';return}
+if(found.includes(n)){found=found.filter(x=>x!==n);$('msg').textContent='Markierung entfernt.'}
+else{found.push(n);$('msg').textContent=w+' · '+deg+'! '+(deg==='Komparativ'?'Wo steht der Vergleich?':'Worauf bezieht sich die Form?')}
+render()}
+g.append(b);row.lastChild.append(g,' ')}
+$('letter').append(row)})
+function render(){
+words.forEach((b,n)=>{b.classList.toggle('seen',!!notes[b.dataset.k]);if(search)b.setAttribute('aria-pressed',String(found.includes(n)));else b.removeAttribute('aria-pressed');b.style.boxShadow=search&&found.includes(n)?'inset 0 -3px #148375':''})
+$('mode').textContent=search?'Beenden · '+found.length+' / '+targets.length:'Steigerungen suchen'
+if(search&&found.length===targets.length)$('msg').textContent='Alle gefunden! Welche Form kommt zweimal vor? Vergleiche ihre Bezugswörter.'
+$('jump').textContent='Merkliste ('+Object.keys(notes).length+')'
+$('list').textContent=Object.keys(notes).length?'':'Noch keine Wörter aufgedeckt.'
+for(let [k,obj] of Object.entries(notes)){
+let d=document.createElement('div'),b=document.createElement('button'),[a,t]=vocab[k];d.innerHTML='<mark>'+k+'</mark> · '+a+'<br>'+t+'<br>';b.textContent=obj.done?'✓ Im Heft':'Als notiert abhaken';b.onclick=()=>{obj.done=!obj.done;render()};d.append(b);$('list').append(d)}
+persist()}
+function modal(tag,title,html,action,fn){
+$('tag').textContent=tag;$('title').textContent=title;$('body').innerHTML=html;$('yes').textContent=action;$('yes').onclick=fn;$('back').textContent='Zurück';if(!pop.open)pop.showModal();pop.scrollTop=0;$('back').focus({preventScroll:true})}
+$('back').onclick=()=>pop.close()
+function help(k,w,i){
+let [a,t,l,r]=vocab[k],hint={
+salutem:'Lies die letzten beiden Wörter als Grußformel.',dicit:'Lies die letzten beiden Wörter als Grußformel.',se:'Verbinde das Reflexivpronomen mit dem letzten Verb.',praebuit:'Lies das Verb zusammen mit se.',pio:'Welche Form desselben Adjektivs steht weiter vorn?',pium:'Vergleiche das Adjektiv im Titel.',improbior:'Trenne zuerst im- als Verneinung und dann -ior ab.',parere:'Welcher Infinitiv passt zum Dativ imperio?',reliquit:'Erkennst du den Perfektstamm auf -liqu-?',praeponere:'Zerlege das Verb in prae- und den Infinitiv. Was stellst du gedanklich nach vorn?',potentissimam:i===7?'Suche dieselbe Form in Satz 04. Zu welchem Nomen gehört sie hier?':'Entferne -issimam. Welcher Stamm bleibt?',miserrimum:'Welches Adjektiv auf -er verbirgt sich hier?',quam:'Betrachte das Wort als Signal für einen Vergleich.',te:'Wen spricht Dido an?',me:'Wer schreibt diesen Brief?',contendit:'Dido zweifelt an seiner Begründung. Welche Bedeutung passt zur indirekten Wiedergabe seiner Worte?',condet:'Achte auf das Futur und das Objekt urbem.',et:i===3?'Suche das zweite et. Welche beiden Personen verbindet das Paar?':'Welche beiden Wörter verbindet es?',creusae:'Wem schreibt Dido?',aeneam:'Wen nennt man hier pius?',aenea:'Lies die drei letzten Wörter als Vergleichsgruppe.',troianorum:'Welche Gruppe führt Äneas an?',dido:'Wer schreibt den Brief?',omnium:'Vergleiche den Beginn von Satz 02. Welche Gruppe nennt der Genitiv?',officio:i===5?'Welches Verb verlangt hier einen Dativ?':'Suche das verwandte Nomen im ersten Satzteil. Welche Funktion hat der Ablativ?',virorum:'Vergleiche viri im nächsten Satz.',viri:'Vergleiche virorum im Satz davor.'
+}[k]||(/ior$|ius$/.test(k)?'Trenne das Zeichen des Komparativs ab. Wie lautet die Grundstufe?':k.includes('issim')?'Streiche -issim- und die Endung. Erkennst du den Stamm?':'Lies den Satz bis zum nächsten Satzzeichen. Welche Wortart brauchst du? Versuche, die Grundform aus Stamm und Endung zu bilden.')
+modal('Satz 0'+(i+1)+' · Erst überlegen',w,'<p>'+hint+'</p>'+(r?'<p>Erinnerst du dich an <b>'+r+'</b>? Was kannst du daraus ableiten?</p>':'')+'<p>Hast du eine Vermutung? Möchtest du die Bedeutung aufdecken und ins Heft übernehmen?</p>','Bedeutung zeigen',()=>{
+notes[k]??={done:false};render();modal(l,w+' · '+a,'<p><mark>'+t+'</mark></p><p>Schreibe die Grundform oder Wendung mit der passenden Bedeutung ins Heft.</p>','Im Heft notiert',()=>{notes[k].done=true;render();pop.close()});$('back').textContent='Später notieren'})
+}
+$('mode').onclick=()=>{search=!search;$('mode').setAttribute('aria-pressed',search);$('task').hidden=!search;$('msg').textContent='';render()}
+let position=0
+$('jump').onclick=()=>{position=window.scrollY;$('notes').focus({preventScroll:true});$('notes').scrollIntoView()}
+$('ret').onclick=()=>{$('jump').focus({preventScroll:true});if(position)window.scrollTo(0,position);else $('letter').scrollIntoView({block:'center'})}
+$('size').onclick=()=>{
+let anchor=words.find(b=>b.getBoundingClientRect().top>document.querySelector('.tools').getBoundingClientRect().bottom)
+let y=anchor?.getBoundingClientRect().top
+let large=$('letter').classList.toggle('large')
+$('size').setAttribute('aria-pressed',large)
+if(anchor)window.scrollBy(0,anchor.getBoundingClientRect().top-y)
+}
+$('reset').onclick=()=>modal('Neustart','Alles löschen?','<p>Deine Merkliste, deine Übersetzung und die Markierungen werden gelöscht.</p>','Alles löschen',()=>{notes={};found=[];draft.value='';$('msg').textContent='';render();pop.close()})
+$('save').onclick=()=>{let a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['33Z – Didos Brief\n\n'+draft.value+'\n\nMerkliste\n'+Object.keys(notes).map(k=>k+' – '+vocab[k].slice(0,3).join(' · ')).join('\n')],{type:'text/plain;charset=utf-8'}));a.download='Dido-Notizen.txt';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)}
+render()
+</script></html>
